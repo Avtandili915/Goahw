@@ -162,15 +162,42 @@ def check_exam(arr1,arr2):
 
 
 # https://www.codewars.com/kata/566fc12495810954b1000030/train/python
-
+def nb_dig(n, d):
+    jami = 0
+    for i in range(n + 1):
+        l = str(i * i)
+        jami += l.count(str(d))
+        
+    return jami
 # https://www.codewars.com/kata/545a4c5a61aa4c6916000755/train/python
-
+def gimme(i):
+    s=sorted(i)
+    return i.index(s[1])
 # https://www.codewars.com/kata/511f11d355fe575d2c000001/train/python
-
+def two_oldest_ages(ages):
+    ages.sort()
+    return ages[-2:]
 # https://www.codewars.com/kata/5b180e9fedaa564a7000009a/train/python
-
+def solve(s):
+    lo=0
+    up=0
+    for i in s:
+        if i.isupper():
+            up+=1
+        else:lo+=1
+    if up>lo:
+        return s.upper()
+    else:return s.lower()
 # https://www.codewars.com/kata/54ff0d1f355cfd20e60001fc/train/python
-
+def factorial(n):
+    if n<0 or n>12:
+        raise ValueError("Zalian didia!")
+    if n==0:
+        return 1
+    sh=1
+    for i in range(1,n+1):
+        sh*=i
+    return sh
 
 # https://www.codewars.com/kata/514b92a657cdc65150000006/train/python
 def solution(number):
@@ -180,3 +207,11 @@ def solution(number):
             sum+=i
     return sum
 # https://www.codewars.com/kata/5264d2b162488dc400000001/train/python
+def spin_words(s):
+    words = s.split()
+    li= []
+    for i in words:
+        if len(i) >= 5:
+            li.append(i[::-1])
+        else:li.append(i)
+    return " ".join(li)
