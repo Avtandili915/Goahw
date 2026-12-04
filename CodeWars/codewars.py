@@ -158,5 +158,25 @@ def check_exam(arr1,arr2):
         else:
             qula-=1
     return max(0, qula)
-            
-  
+
+
+
+# https://www.codewars.com/kata/566fc12495810954b1000030/train/python
+
+# https://www.codewars.com/kata/545a4c5a61aa4c6916000755/train/python
+
+# https://www.codewars.com/kata/511f11d355fe575d2c000001/train/python
+
+# https://www.codewars.com/kata/5b180e9fedaa564a7000009a/train/python
+
+# https://www.codewars.com/kata/54ff0d1f355cfd20e60001fc/train/python
+
+
+# https://www.codewars.com/kata/514b92a657cdc65150000006/train/python
+def solution(number):
+    sum = 0
+    for i in range(0, number):
+        if i%3==0 or i%5==0:
+            sum+=i
+    return sum
+# https://www.codewars.com/kata/5264d2b162488dc400000001/train/python
