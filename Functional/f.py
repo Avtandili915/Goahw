@@ -222,6 +222,22 @@ def add(a, b):
 print(add(5, 3))  # 8
 
 
+# Decorators — დეკორატორი ფუნქციას დამატებით მოქმედებას უმატებს.
+# @decorator სინტაქსი ფუნქციას დეკორატორში ატარებს.
+
+def my_decorator(func):
+    def wrapper():
+        print("Before function")
+        func()
+        print("After function")
+    return wrapper
+
+@my_decorator
+def greet():
+    print("Hello, Avtandil!")
+
+greet()
+
 
 # ფუნქცია	        დანიშნულება
 
@@ -434,36 +450,37 @@ print(text.center(10, "-"))
 # 17	Set	                              179–193
 # 18	Dictionary	                      195–215
 # 19	def, return, add()	              218–222
-# 20	abs()	                          228–231
-# 21	round()	                          233–236
-# 22	pow()	                          238–240
-# 23	sum()	                          242–245
-# 24	sorted()	                      247–250
-# 25	reversed()	                      252–255
-# 26	enumerate()	                      257–266
-# 27	zip()	                          269–279
-# 28	any()	                          281–285
-# 29	all()	                          287–291
-# 30	upper()	                          294–297
-# 31	lower()	                          299–302
-# 32	capitalize()	                  304–307
-# 33	title()	                          309–312
-# 34	swapcase()	                      314–317
-# 35	strip()	                          319–322
-# 36	lstrip()	                      324–327
-# 37	rstrip()	                      329–332
-# 38	split()	                          334–337
-# 39	join()	                          339–342
-# 40	replace()	                      344–347
-# 41	find()	                          349–352
-# 42	count()	                          354–357
-# 43	startswith()	                  359–362
-# 44	endswith()	                      364–367
-# 45	isupper()	                      369–372
-# 46	islower()	                      374–377
-# 47	isdigit()	                      379–382
-# 48	isalpha()	                      384–387
-# 49	isalnum()	                      389–392
-# 50	isspace()	                      394–397
-# 51	zfill()	                          399–402
-# 52	center()	                      404–407
+# 20    Decorators — დეკორატორები        225–239
+# 21	abs()	                          244–247
+# 22	round()	                          249–252
+# 23	pow()	                          254–256
+# 24	sum()	                          258–261
+# 25	sorted()	                      263–266
+# 26	reversed()	                      268–271
+# 27	enumerate()	                      273–282
+# 28	zip()	                          285–295
+# 29	any()	                          297–301
+# 30	all()	                          303–307
+# 31	upper()	                          310–313
+# 32	lower()	                          315–318
+# 33	capitalize()	                  320–323
+# 34	title()	                          325–328
+# 35	swapcase()	                      330–333
+# 36	strip()	                          335–338
+# 37	lstrip()	                      340–343
+# 38	rstrip()	                      345–348
+# 39	split()	                          350–353
+# 40	join()	                          355–358
+# 41	replace()	                      360–363
+# 42	find()	                          365–368
+# 43	count()	                          370–373
+# 44	startswith()	                  375–378
+# 45	endswith()	                      380–383
+# 46	isupper()	                      385–388
+# 47	islower()	                      390–393
+# 48	isdigit()	                      395–398
+# 49	isalpha()	                      400–403
+# 50	isalnum()	                      405–408
+# 51	isspace()	                      410–413
+# 52	zfill()	                          415–418
+# 53	center()	                      420–423
